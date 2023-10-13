@@ -21,7 +21,7 @@
 |Email:|01fe23bci095@kletech.ac.in|
 |Interests:|Reading,listening music|
 |Special skills:|none|
-|GitHub:https://github.com/Aishwarya095/01fe23bci095|
+|GitHub:|https://github.com/Aishwarya095/01fe23bci095|
 |LinkedIn:|NA|
 
 
