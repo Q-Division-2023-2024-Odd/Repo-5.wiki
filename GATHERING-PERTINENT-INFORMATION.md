@@ -10,3 +10,4 @@ An "ELECTRONIC COMPONENT CUTTING BOT " refers to an automated cutting machine de
 5. The cutting bots ensure consistent and precise lead lengths for all the components , reducing the possibility of errors and thus improving the quality of the product.
  
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-5/assets/146256299/b3fe2a4c-7a6b-4743-876b-bf7197a11dab)
+![image](https://github.com/Q-Division-2023-2024-Odd/Repo-5/assets/146256299/1c4ba237-a913-478f-bbb8-17a767062b72)
