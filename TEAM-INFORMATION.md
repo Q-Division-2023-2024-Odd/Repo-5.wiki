@@ -1,3 +1,5 @@
+
+
 |Sl.No|Content|INFO|
 |-----|-------|----|
 |01|IMAGE||
@@ -13,16 +15,16 @@
 
 
 
-
-|Image:|Your Image|
-|------|-----------|
-|Name:|Aishwarya Appannagol|
-|Address:|Jamkhandi Baglkot|
-|Email:|01fe23bci095@kletech.ac.in|
-|Interests:|Reading,listening music|
-|Special skills:|none|
-|GitHub:|https://github.com/Aishwarya095/01fe23bci095|
-|LinkedIn:|NA|
+|Sl.No|Content|INFO|
+|-----|--------|----|
+|01|IMAGE|
+|02|NAME|AISHWARYA APPANNAGOL|
+|03|ADRESS|JAMKHANDI,BAGLKOT|
+|04|EMAIL ID| 01fe23bci095@kletech.ac.in|
+|05|Interests:|READING,MUSIC|
+|06|SPECIAL SKILLS:|PATIENCE,EMPATY|
+|07|GITHUB|https://github.com/Aishwarya095/01fe23bci095|
+|08LINKEDIN|
 
 
 
@@ -50,6 +52,7 @@
 |06|SPECIAL SKILLS|DANCING|
 |07|GITHUB|https://github.com/01fe23bci096/Riya-Magadum.git|
 |08|LINKEDIN|
+
 
 
 
