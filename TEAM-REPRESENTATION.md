@@ -8,3 +8,18 @@
 |06|SPECIAL SKILLS| TEAM WORK , ACTIVE LISTENING , PATIENCE , ADAPTABILITY , INTER PERSONAL COMMUNICATION |
 |07|GITHUB|![](https://avatars.githubusercontent.com/u/146256299?v=4)|
 |08|LINKEDIN |
+
+
+
+
+
+
+|Image:|Your Image|
+|------|-----------|
+|Name:|Aishwarya Appannagol|
+|Address:|Jamkhandi Baglkot|
+|Email:|01fe23bci095@kletech.ac.in|
+|Interests:|Reading,listening music|
+|Special skills:|none|
+|GitHub:
+|LinkedIn:|NA|
