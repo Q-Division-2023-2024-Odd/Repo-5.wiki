@@ -1,6 +1,6 @@
 |Sl.No|Content|INFO|
 |-----|-------|----|
-|01|IMAGE|![WhatsApp Image 2023-10-13 at 22 08 04_11b5e18b](https://github.com/Q-Division-2023-2024-Odd/Repo-5/assets/146256299/2662059b-74e8-4634-bf88-0133134e1910)|
+|01|IMAGE||
 |02|NAME|AMAANALI DODDAMANI|
 |03|ADDRESS| MANOJ TULSIVIHAR GOPANKOPPA EXTENSION HUBLI|
 |04|EMAIL ID |01fe23bci091@kletech.ac.in|
