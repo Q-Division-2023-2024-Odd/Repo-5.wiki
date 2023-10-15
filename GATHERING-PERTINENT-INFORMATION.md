@@ -13,7 +13,7 @@ An "ELECTRONIC COMPONENT CUTTING BOT " refers to an automated cutting machine de
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-5/assets/146256299/1c4ba237-a913-478f-bbb8-17a767062b72)
 
 
-# MECHANISMS
+# MECHANISMS AND FUNCTIONS
 *  The machine should be easier to build using servo motors that will reduce the steps in cutting mechanism instead of stepper motors. 
 *  Encoder sensor is used to provide the feedback of the motion,speed during cutting. 
 * The base plate also make the design more strong and easier to build.
