@@ -11,3 +11,16 @@ An "ELECTRONIC COMPONENT CUTTING BOT " refers to an automated cutting machine de
  
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-5/assets/146256299/b3fe2a4c-7a6b-4743-876b-bf7197a11dab)
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-5/assets/146256299/1c4ba237-a913-478f-bbb8-17a767062b72)
+
+
+# MECHANISMS
+*  The machine should be easier to build using servo motors that will reduce the steps in cutting mechanism instead of stepper motors. 
+*  Encoder sensor is used to provide the feedback of the motion,speed during cutting. 
+* The base plate also make the design more strong and easier to build.
+* The conveyor belt is used to transport the materials from one point to another and it can help to improve safety by reducing the need for manual handling of the materials. 
+*  The motor then rotates the soft shaft also rotates with it to the angle and maintains its position until a new signal is sent. Servo motors are
+more expensive and more difficult to control than stepper motors, but they are more accurate and faster. 
+*  A optocoupler sensor is used to count how many resistors are being fed into the machine before it gets cut. 
+*  In cutting mechanism, two servo motors with blades are attached and the blades can be controlled independently. 
+*  The servo angle can be adjusted to keep the blades close and they travel at the same speed and same time to ensure a uniform cut on
+the either sides.
