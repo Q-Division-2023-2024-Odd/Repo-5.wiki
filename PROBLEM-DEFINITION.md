@@ -1,7 +1,8 @@
+# PROBLEM DEFINITION
 Design an electronic component cutting bot which gotta be automatic . It should be work in a hybrid mode and be fixed  at one place .It must be user friendly and consume less time and electricty . The machine should have a warranty of 2 years. It should weigh around less than 7 kg . The size / dimensions of it should be 2*2*2 ft . The budget to design and build this bot should not exceed Rs 7000. It should cut the component in a time span of around 5-10 sec  . It should cut 5 components at a time . It should display the cutting process and indicate / alert the user once the process is completed .
 
 
-# 3.1 QUESTIONS AND ANSWERS
+## 3.1 QUESTIONS AND ANSWERS
 
 
 <html>
