@@ -28,9 +28,7 @@ Design an electronic component cutting bot which gotta be automatic . It should 
   |   | Work in a organised manner |   | Function |  
   |   | It should work continiously for around 3 hours |   |   | constraint
   | How should the machine be ? | Robust , eco-friendly | objective |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
+  
 
 <!--EndFragment-->
 </body>
