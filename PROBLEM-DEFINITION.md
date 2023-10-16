@@ -6,7 +6,7 @@ Design an electronic component cutting bot which gotta be automatic . It should 
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
